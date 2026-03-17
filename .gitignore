@@ -1,0 +1,9 @@
+/.idea/
+data/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+/.venv/
+/.ipynb_checkpoints/
+/dataset/

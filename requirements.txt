@@ -1,0 +1,6 @@
+torch>=2.6
+transformers>=4.40
+datasets>=2.19
+accelerate>=0.29
+matplotlib>=3.8
+pandas>=2.0
